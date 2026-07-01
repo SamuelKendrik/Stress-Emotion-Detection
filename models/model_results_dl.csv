@@ -1,0 +1,2 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1 Score (%),Training Time (s),Rank
+CNN_LSTM,89.24,89.68,89.24,89.24,313.08,1
